@@ -1,0 +1,14 @@
+# breaker
+
+> Async circuit breaker for Rust: sliding-window failure-rate tripping,. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [breaker](https://docs.rs/breaker): v2.0.2, Async circuit breaker for Rust: sliding-window failure-rate tripping,
+
+## Docs
+
+- [breaker site](https://breaker.wyattau.com/)
+- [Source](https://github.com/WyattAu/breaker)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
