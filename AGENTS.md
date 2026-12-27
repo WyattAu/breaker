@@ -32,8 +32,7 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 | Concern | File |
 |---|---|
-| Package spec | `SPEC.md` |
-| Requirements | `REQUIREMENTS.md` |
+| Behavior requirements | `REQUIREMENTS.md` |
 | Threat model | `THREAT-MODEL.md` |
 | Performance SLOs | `PERF-SLO.md` |
 | Formal proofs | `proofs/` |

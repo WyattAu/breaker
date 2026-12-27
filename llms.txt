@@ -6,7 +6,6 @@
 - [Cargo.toml](Cargo.toml)
 - [PERF-SLO.md](PERF-SLO.md)
 - [REQUIREMENTS.md](REQUIREMENTS.md)
-- [SPEC.md](SPEC.md)
 - [THREAT-MODEL.md](THREAT-MODEL.md)
 - [proofs](proofs/)
 - [src](src/)
