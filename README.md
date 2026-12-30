@@ -17,10 +17,10 @@ errors, and a real [Tower](https://docs.rs/tower) layer.
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>2.0.2</td><td></td></tr>
-<tr><td>downloads</td><td>11,427</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>11,509</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>63.2 %</td><td><sub>↑</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>57</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>61.1 %</td><td><sub>↑</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>54</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
 <tr><td>advisories warnings</td><td>3</td><td></td></tr>
@@ -54,7 +54,7 @@ errors, and a real [Tower](https://docs.rs/tower) layer.
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| breaker | 2.0.2 | 11427 | 0 | 5 | n/a | 6 | false | false |
+| breaker | 2.0.2 | 11509 | 0 | 5 | n/a | 6 | false | false |
 </details>
 
 ```mermaid
@@ -79,7 +79,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| breaker | 2.0.2 | 11427 | 0 | 5 | n/a | 6 | false | false |
+| breaker | 2.0.2 | 11509 | 0 | 5 | n/a | 6 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
